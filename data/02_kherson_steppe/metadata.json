@@ -1,0 +1,25 @@
+{
+  "name": "02_kherson_steppe",
+  "description": "Південний степ — прямокутні та зрошувані поля (серпень 2024)",
+  "scene_id": "S2B_36TWS_20240823_0_L2A",
+  "acquisition_date": "2024-08-23T08:47:20.656Z",
+  "cloud_cover_percent": 0.04,
+  "source": "Copernicus Sentinel-2 L2A (AWS Earth Search STAC)",
+  "ground_truth_source": "ESA WorldCover 10m v200 2021 (N45E033)",
+  "target_lon_lat": [
+    33.55,
+    46.55
+  ],
+  "crop_size_px": [
+    1024,
+    1024
+  ],
+  "resolution_m": 10,
+  "crs": "EPSG:32636",
+  "bounds_crs": [
+    537040.0,
+    5150190.0,
+    547280.0,
+    5160430.0
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "total_fields": 356,
+  "vegetated_fields": 31,
+  "bare_or_harvested_fields": 325,
+  "total_vectorized_area_ha": 8461.99,
+  "mean_field_area_ha": 23.77,
+  "mean_compactness": 0.6354,
+  "total_vertices_raw": 37142,
+  "total_vertices_simplified": 4145,
+  "vertex_reduction_percent": 88.84,
+  "simplify_tolerance_m": 20.0,
+  "crs": "EPSG:32636",
+  "scene_name": "02_kherson_steppe",
+  "processing_time_sec": 14.07,
+  "geojson_utm": "fields_utm.geojson",
+  "geojson_wgs84": "fields_wgs84.geojson",
+  "evaluation": {
+    "gt_cropland_fraction": 0.9205,
+    "pred_field_fraction": 0.8086,
+    "gt_iou": 0.8323,
+    "gt_f1_dice": 0.9085,
+    "gt_precision": 0.9713,
+    "gt_recall": 0.8533,
+    "gt_pixel_accuracy": 0.8418,
+    "vectorization_fidelity_iou": 0.9783,
+    "boundary_alignment_score": 0.8668,
+    "mean_intra_field_ndvi_std": 0.0248
+  },
+  "top_5_largest_fields": [
+    {
+      "field_id": 181,
+      "area_ha": 402.65,
+      "compactness": 0.6719,
+      "mean_ndvi": 0.2046,
+      "crop_state": "рілля_або_зібраний_врожай"
+    },
+    {
+      "field_id": 58,
+      "area_ha": 243.94,
+      "compactness": 0.5785,
+      "mean_ndvi": 0.1657,
+      "crop_state": "рілля_або_зібраний_врожай"
+    },
+    {
+      "field_id": 178,
+      "area_ha": 243.28,
+      "compactness": 0.435,
+      "mean_ndvi": 0.2437,
+      "crop_state": "рілля_або_зібраний_врожай"
+    },
+    {
+      "field_id": 57,
+      "area_ha": 205.22,
+      "compactness": 0.4757,
+      "mean_ndvi": 0.1657,
+      "crop_state": "рілля_або_зібраний_врожай"
+    },
+    {
+      "field_id": 65,
+      "area_ha": 194.62,
+      "compactness": 0.3745,
+      "mean_ndvi": 0.1806,
+      "crop_state": "рілля_або_зібраний_врожай"
+    }
+  ]
+}

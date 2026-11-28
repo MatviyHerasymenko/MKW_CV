@@ -1,0 +1,25 @@
+{
+  "name": "04_podillia_mosaic",
+  "description": "Поділля — мозаїчні та витягнуті ділянки (серпень 2024)",
+  "scene_id": "S2B_35UNQ_20240825_0_L2A",
+  "acquisition_date": "2024-08-25T09:26:42.939Z",
+  "cloud_cover_percent": 0.0,
+  "source": "Copernicus Sentinel-2 L2A (AWS Earth Search STAC)",
+  "ground_truth_source": "ESA WorldCover 10m v200 2021 (N48E027)",
+  "target_lon_lat": [
+    27.45,
+    49.25
+  ],
+  "crop_size_px": [
+    1024,
+    1024
+  ],
+  "resolution_m": 10,
+  "crs": "EPSG:32635",
+  "bounds_crs": [
+    527620.0,
+    5450230.0,
+    537860.0,
+    5460470.0
+  ]
+}

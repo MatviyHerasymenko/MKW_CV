@@ -1,0 +1,25 @@
+{
+  "name": "01_cherkasy_summer",
+  "description": "Черкаська область — великі геометричні поля, село та ліс (серпень 2024)",
+  "scene_id": "S2A_36UUV_20240824_0_L2A",
+  "acquisition_date": "2024-08-24T09:06:37.550Z",
+  "cloud_cover_percent": 0.06,
+  "source": "Copernicus Sentinel-2 L2A (AWS Earth Search STAC)",
+  "ground_truth_source": "ESA WorldCover 10m v200 2021 (N48E030)",
+  "target_lon_lat": [
+    31.55,
+    49.02
+  ],
+  "crop_size_px": [
+    1024,
+    1024
+  ],
+  "resolution_m": 10,
+  "crs": "EPSG:32636",
+  "bounds_crs": [
+    388860.0,
+    5425580.0,
+    399100.0,
+    5435820.0
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "num_scenes": 4,
+  "mean_gt_iou": 0.7143,
+  "mean_gt_f1_dice": 0.829,
+  "mean_gt_precision": 0.831,
+  "mean_gt_recall": 0.8349,
+  "mean_vectorization_fidelity_iou": 0.9674,
+  "scenes": [
+    {
+      "total_fields": 224,
+      "vegetated_fields": 137,
+      "bare_or_harvested_fields": 87,
+      "total_vectorized_area_ha": 6551.95,
+      "mean_field_area_ha": 29.25,
+      "mean_compactness": 0.5814,
+      "total_vertices_raw": 31434,
+      "total_vertices_simplified": 3069,
+      "vertex_reduction_percent": 90.24,
+      "simplify_tolerance_m": 20.0,
+      "crs": "EPSG:32636",
+      "scene_name": "01_cherkasy_summer",
+      "processing_time_sec": 10.6,
+      "geojson_utm": "fields_utm.geojson",
+      "geojson_wgs84": "fields_wgs84.geojson",
+      "evaluation": {
+        "gt_cropland_fraction": 0.6984,
+        "pred_field_fraction": 0.6256,
+        "gt_iou": 0.803,
+        "gt_f1_dice": 0.8907,
+        "gt_precision": 0.9425,
+        "gt_recall": 0.8443,
+        "gt_pixel_accuracy": 0.8553,
+        "vectorization_fidelity_iou": 0.9746,
+        "boundary_alignment_score": 0.9184,
+        "mean_intra_field_ndvi_std": 0.0777
+      },
+      "top_5_largest_fields": [
+        {
+          "field_id": 158,
+          "area_ha": 509.67,
+          "compactness": 0.1617,
+          "mean_ndvi": 0.3876,
+          "crop_state": "вегетуючі_посіви"
+        },
+        {
+          "field_id": 200,
+          "area_ha": 181.59,
+          "compactness": 0.3463,
+          "mean_ndvi": 0.539,
+          "crop_state": "вегетуючі_посіви"
+        },
+        {
+          "field_id": 155,
+          "area_ha": 172.39,
+          "compactness": 0.3933,
+          "mean_ndvi": 0.4179,
+          "crop_state": "вегетуючі_посіви"
+        },
+        {
+          "field_id": 153,
+          "area_ha": 161.38,
+          "compactness": 0.6313,
+          "mean_ndvi": 0.2243,
+          "crop_state": "рілля_або_зібраний_врожай"
+        },
+        {
+          "field_id": 165,
+          "area_ha": 140.04,
+          "compactness": 0.5065,
+          "mean_ndvi": 0.4291,
+          "crop_state": "вегетуючі_посіви"
+        }
+      ]
+    },
+    {
+      "total_fields": 356,
+      "vegetated_fields": 31,
+      "bare_or_harvested_fields": 325,
+      "total_vectorized_area_ha": 8461.99,
+      "mean_field_area_ha": 23.77,
+      "mean_compactness": 0.6354,
+      "total_vertices_raw": 37142,
+      "total_vertices_simplified": 4145,
+      "vertex_reduction_percent": 88.84,
+      "simplify_tolerance_m": 20.0,
+      "crs": "EPSG:32636",
+      "scene_name": "02_kherson_steppe",
+      "processing_time_sec": 14.07,
+      "geojson_utm": "fields_utm.geojson",
+      "geojson_wgs84": "fields_wgs84.geojson",
+      "evaluation": {
+        "gt_cropland_fraction": 0.9205,
+        "pred_field_fraction": 0.8086,
+        "gt_iou": 0.8323,
+        "gt_f1_dice": 0.9085,
+        "gt_precision": 0.9713,
+        "gt_recall": 0.8533,
+        "gt_pixel_accuracy": 0.8418,
+        "vectorization_fidelity_iou": 0.9783,
+        "boundary_alignment_score": 0.8668,
+        "mean_intra_field_ndvi_std": 0.0248
+      },
+      "top_5_largest_fields": [
+        {
+          "field_id": 181,
+          "area_ha": 402.65,
+          "compactness": 0.6719,
+          "mean_ndvi": 0.2046,
+          "crop_state": "рілля_або_зібраний_врожай"
+        },
+        {
+          "field_id": 58,
+          "area_ha": 243.94,
+          "compactness": 0.5785,
+          "mean_ndvi": 0.1657,
+          "crop_state": "рілля_або_зібраний_врожай"
+        },
+        {
+          "field_id": 178,
+          "area_ha": 243.28,
+          "compactness": 0.435,
+          "mean_ndvi": 0.2437,
+          "crop_state": "рілля_або_зібраний_врожай"
+        },
+        {
+          "field_id": 57,
+          "area_ha": 205.22,
+          "compactness": 0.4757,
+          "mean_ndvi": 0.1657,
+          "crop_state": "рілля_або_зібраний_врожай"
+        },
+        {
+          "field_id": 65,
+          "area_ha": 194.62,
+          "compactness": 0.3745,
+          "mean_ndvi": 0.1806,
+          "crop_state": "рілля_або_зібраний_врожай"
+        }
+      ]
+    },
+    {
+      "total_fields": 225,
+      "vegetated_fields": 168,
+      "bare_or_harvested_fields": 57,
+      "total_vectorized_area_ha": 6676.04,
+      "mean_field_area_ha": 29.67,
+      "mean_compactness": 0.5494,
+      "total_vertices_raw": 32462,
+      "total_vertices_simplified": 3990,
+      "vertex_reduction_percent": 87.71,
+      "simplify_tolerance_m": 20.0,
+      "crs": "EPSG:32636",
+      "scene_name": "03_poltava_spring",
+      "processing_time_sec": 9.71,
+      "geojson_utm": "fields_utm.geojson",
+      "geojson_wgs84": "fields_wgs84.geojson",
+      "evaluation": {
+        "gt_cropland_fraction": 0.5649,
+        "pred_field_fraction": 0.6372,
+        "gt_iou": 0.6135,
+        "gt_f1_dice": 0.7605,
+        "gt_precision": 0.7173,
+        "gt_recall": 0.8091,
+        "gt_pixel_accuracy": 0.712,
+        "vectorization_fidelity_iou": 0.9651,
+        "boundary_alignment_score": 0.8644,
+        "mean_intra_field_ndvi_std": 0.0833
+      },
+      "top_5_largest_fields": [
+        {
+          "field_id": 110,
+          "area_ha": 395.43,
+          "compactness": 0.2791,
+          "mean_ndvi": 0.3313,
+          "crop_state": "вегетуючі_посіви"
+        },
+        {
+          "field_id": 41,
+          "area_ha": 320.94,
+          "compactness": 0.2139,
+          "mean_ndvi": 0.6959,
+          "crop_state": "вегетуючі_посіви"
+        },
+        {
+          "field_id": 126,
+          "area_ha": 260.62,
+          "compactness": 0.7078,
+          "mean_ndvi": 0.2679,
+          "crop_state": "рілля_або_зібраний_врожай"
+        },
+        {
+          "field_id": 19,
+          "area_ha": 247.52,
+          "compactness": 0.2918,
+          "mean_ndvi": 0.5992,
+          "crop_state": "вегетуючі_посіви"
+        },
+        {
+          "field_id": 94,
+          "area_ha": 246.35,
+          "compactness": 0.5949,
+          "mean_ndvi": 0.2333,
+          "crop_state": "рілля_або_зібраний_врожай"
+        }
+      ]
+    },
+    {
+      "total_fields": 267,
+      "vegetated_fields": 219,
+      "bare_or_harvested_fields": 48,
+      "total_vectorized_area_ha": 5520.61,
+      "mean_field_area_ha": 20.68,
+      "mean_compactness": 0.5455,
+      "total_vertices_raw": 42258,
+      "total_vertices_simplified": 4421,
+      "vertex_reduction_percent": 89.54,
+      "simplify_tolerance_m": 20.0,
+      "crs": "EPSG:32635",
+      "scene_name": "04_podillia_mosaic",
+      "processing_time_sec": 11.75,
+      "geojson_utm": "fields_utm.geojson",
+      "geojson_wgs84": "fields_wgs84.geojson",
+      "evaluation": {
+        "gt_cropland_fraction": 0.4384,
+        "pred_field_fraction": 0.527,
+        "gt_iou": 0.6082,
+        "gt_f1_dice": 0.7563,
+        "gt_precision": 0.6928,
+        "gt_recall": 0.8328,
+        "gt_pixel_accuracy": 0.7648,
+        "vectorization_fidelity_iou": 0.9515,
+        "boundary_alignment_score": 0.8542,
+        "mean_intra_field_ndvi_std": 0.0826
+      },
+      "top_5_largest_fields": [
+        {
+          "field_id": 202,
+          "area_ha": 219.4,
+          "compactness": 0.1672,
+          "mean_ndvi": 0.7907,
+          "crop_state": "вегетуючі_посіви"
+        },
+        {
+          "field_id": 210,
+          "area_ha": 187.09,
+          "compactness": 0.1231,
+          "mean_ndvi": 0.6685,
+          "crop_state": "вегетуючі_посіви"
+        },
+        {
+          "field_id": 200,
+          "area_ha": 134.08,
+          "compactness": 0.3091,
+          "mean_ndvi": 0.8032,
+          "crop_state": "вегетуючі_посіви"
+        },
+        {
+          "field_id": 95,
+          "area_ha": 114.16,
+          "compactness": 0.3427,
+          "mean_ndvi": 0.5059,
+          "crop_state": "вегетуючі_посіви"
+        },
+        {
+          "field_id": 12,
+          "area_ha": 104.25,
+          "compactness": 0.4493,
+          "mean_ndvi": 0.5057,
+          "crop_state": "вегетуючі_посіви"
+        }
+      ]
+    }
+  ]
+}

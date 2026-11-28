@@ -1,0 +1,66 @@
+{
+  "total_fields": 267,
+  "vegetated_fields": 219,
+  "bare_or_harvested_fields": 48,
+  "total_vectorized_area_ha": 5520.61,
+  "mean_field_area_ha": 20.68,
+  "mean_compactness": 0.5455,
+  "total_vertices_raw": 42258,
+  "total_vertices_simplified": 4421,
+  "vertex_reduction_percent": 89.54,
+  "simplify_tolerance_m": 20.0,
+  "crs": "EPSG:32635",
+  "scene_name": "04_podillia_mosaic",
+  "processing_time_sec": 11.75,
+  "geojson_utm": "fields_utm.geojson",
+  "geojson_wgs84": "fields_wgs84.geojson",
+  "evaluation": {
+    "gt_cropland_fraction": 0.4384,
+    "pred_field_fraction": 0.527,
+    "gt_iou": 0.6082,
+    "gt_f1_dice": 0.7563,
+    "gt_precision": 0.6928,
+    "gt_recall": 0.8328,
+    "gt_pixel_accuracy": 0.7648,
+    "vectorization_fidelity_iou": 0.9515,
+    "boundary_alignment_score": 0.8542,
+    "mean_intra_field_ndvi_std": 0.0826
+  },
+  "top_5_largest_fields": [
+    {
+      "field_id": 202,
+      "area_ha": 219.4,
+      "compactness": 0.1672,
+      "mean_ndvi": 0.7907,
+      "crop_state": "вегетуючі_посіви"
+    },
+    {
+      "field_id": 210,
+      "area_ha": 187.09,
+      "compactness": 0.1231,
+      "mean_ndvi": 0.6685,
+      "crop_state": "вегетуючі_посіви"
+    },
+    {
+      "field_id": 200,
+      "area_ha": 134.08,
+      "compactness": 0.3091,
+      "mean_ndvi": 0.8032,
+      "crop_state": "вегетуючі_посіви"
+    },
+    {
+      "field_id": 95,
+      "area_ha": 114.16,
+      "compactness": 0.3427,
+      "mean_ndvi": 0.5059,
+      "crop_state": "вегетуючі_посіви"
+    },
+    {
+      "field_id": 12,
+      "area_ha": 104.25,
+      "compactness": 0.4493,
+      "mean_ndvi": 0.5057,
+      "crop_state": "вегетуючі_посіви"
+    }
+  ]
+}

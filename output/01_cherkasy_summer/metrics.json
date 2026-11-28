@@ -1,0 +1,66 @@
+{
+  "total_fields": 224,
+  "vegetated_fields": 137,
+  "bare_or_harvested_fields": 87,
+  "total_vectorized_area_ha": 6551.95,
+  "mean_field_area_ha": 29.25,
+  "mean_compactness": 0.5814,
+  "total_vertices_raw": 31434,
+  "total_vertices_simplified": 3069,
+  "vertex_reduction_percent": 90.24,
+  "simplify_tolerance_m": 20.0,
+  "crs": "EPSG:32636",
+  "scene_name": "01_cherkasy_summer",
+  "processing_time_sec": 10.6,
+  "geojson_utm": "fields_utm.geojson",
+  "geojson_wgs84": "fields_wgs84.geojson",
+  "evaluation": {
+    "gt_cropland_fraction": 0.6984,
+    "pred_field_fraction": 0.6256,
+    "gt_iou": 0.803,
+    "gt_f1_dice": 0.8907,
+    "gt_precision": 0.9425,
+    "gt_recall": 0.8443,
+    "gt_pixel_accuracy": 0.8553,
+    "vectorization_fidelity_iou": 0.9746,
+    "boundary_alignment_score": 0.9184,
+    "mean_intra_field_ndvi_std": 0.0777
+  },
+  "top_5_largest_fields": [
+    {
+      "field_id": 158,
+      "area_ha": 509.67,
+      "compactness": 0.1617,
+      "mean_ndvi": 0.3876,
+      "crop_state": "вегетуючі_посіви"
+    },
+    {
+      "field_id": 200,
+      "area_ha": 181.59,
+      "compactness": 0.3463,
+      "mean_ndvi": 0.539,
+      "crop_state": "вегетуючі_посіви"
+    },
+    {
+      "field_id": 155,
+      "area_ha": 172.39,
+      "compactness": 0.3933,
+      "mean_ndvi": 0.4179,
+      "crop_state": "вегетуючі_посіви"
+    },
+    {
+      "field_id": 153,
+      "area_ha": 161.38,
+      "compactness": 0.6313,
+      "mean_ndvi": 0.2243,
+      "crop_state": "рілля_або_зібраний_врожай"
+    },
+    {
+      "field_id": 165,
+      "area_ha": 140.04,
+      "compactness": 0.5065,
+      "mean_ndvi": 0.4291,
+      "crop_state": "вегетуючі_посіви"
+    }
+  ]
+}
